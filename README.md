@@ -2,7 +2,7 @@
 
 ## **About me**
 
-I am a CADT student studying Cybersecurity. I am learning how to use AI tools effectively and safely for productivity and research.
+My name is Sakana. I am a CADT student studying Cybersecurity. I am learning how to use AI tools effectively and safely for productivity and research.
 
 ## **What I learned**
 
@@ -20,7 +20,7 @@ I am a CADT student studying Cybersecurity. I am learning how to use AI tools ef
   
 # **Tools I used**
 
-**ChatGPT**: drafted ideas and checked summaries
+**ChatGPT/Gemini**: drafted ideas and checked summaries
 
 **GitHub**: built and hosted my portfolio repository
 
@@ -29,3 +29,9 @@ I am a CADT student studying Cybersecurity. I am learning how to use AI tools ef
 **NotebookLM**: discribe about the documents that I add on it.
 
 **Semantic Scholar**: find papers or books and if the books is too long it help us to summaries in short for making me easy to understand what the books talk about without wasting more time on it.
+
+**Zotero**: save papers, books or files in our browser to the drop in the Zotero to make us easy and save our time for downloading files in browser.
+
+ ## **Contact**
+ **Facebook** https://www.facebook.com/sakanaoct10
+ **TikTok**:  https://www.tiktok.com/@5suta.inthehugesky (Streak ort)
